@@ -1,0 +1,7 @@
+{"ts":1.0,"model":"gpt-4o","latency_ms":820,"prompt_tokens":1200,"completion_tokens":300,"status":200}
+{"ts":2.0,"model":"gpt-4o","latency_ms":1500,"prompt_tokens":900,"completion_tokens":120,"status":500}
+{"ts":3.0,"model":"claude","latency_ms":410,"prompt_tokens":800,"completion_tokens":200,"status":200}
+{"ts":4.0,"model":"gpt-4o-mini","latency_ms":300,"prompt_tokens":500,"completion_tokens":80,"status":200}
+{"ts":5.0,"model":"gpt-4o","latency_ms":2200,"prompt_tokens":2000,"completion_tokens":600,"status":429}
+GARBAGE LINE NOT JSON
+{"ts":6.0,"model":"claude","latency_ms":650,"prompt_tokens":1100,"completion_tokens":250,"status":200}
